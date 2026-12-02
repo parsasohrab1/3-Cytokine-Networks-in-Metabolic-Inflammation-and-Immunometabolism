@@ -126,3 +126,24 @@ def test_human_only_glucose_edge_does_not_transfer_silently_to_mouse():
     result = validate(body)
     assert result["edges"][0]["status"] == "species_mismatch"
     assert "12235117" in result["edges"][0]["sentence_en"]
+
+
+def test_hiding_the_itaconate_edge_removes_support():
+    body = {
+        "title": "Itaconate brake",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "adipose",
+        "hypothesis": "Itaconate restrains IL-1β.",
+        "analysis_plan": "",
+        "primary_endpoint": "direction",
+        "declared_layers": ["transcriptome"],
+        "nodes": [{"symbol": "ITACONATE"}, {"symbol": "IL1B"}],
+        "edges": [{"source": "ITACONATE", "target": "IL1B", "relation": "inhibits"}],
+    }
+    full = validate(body)
+    hidden = validate(body, hide_edge_ids=["P06"])
+    assert full["band"] == "aligned"
+    assert hidden["band"] == "divergent"
+    assert hidden["edges"][0]["status"] == "unsupported"
+    assert full["result_hash"] == validate(body)["result_hash"]

@@ -1,0 +1,42 @@
+[
+  {
+    "accession": "GSE59034",
+    "repository": "GEO",
+    "title": "A Memory for Obesity in Adipose Tissue",
+    "organism": "Homo sapiens",
+    "sample_count": 48,
+    "entry_type": "GSE",
+    "uid": "200059034",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "GSE25401",
+    "repository": "GEO",
+    "title": "Adipose Tissue MicroRNAs as Regulators of CCL2 Production in Human Obesity [gene expression]",
+    "organism": "Homo sapiens",
+    "sample_count": 56,
+    "entry_type": "GSE",
+    "uid": "200025401",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "GSE48452",
+    "repository": "GEO",
+    "title": "Human liver biopsy of different phases from control to NASH",
+    "organism": "Homo sapiens",
+    "sample_count": 73,
+    "entry_type": "GSE",
+    "uid": "200048452",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "GSE20966",
+    "repository": "GEO",
+    "title": "Gene expression profiles of beta-cell enriched tissue obtained by Laser Capture Microdissection from subjects with type 2 diabetes",
+    "organism": "Homo sapiens",
+    "sample_count": 20,
+    "entry_type": "GSE",
+    "uid": "200020966",
+    "source": "NCBI E-utilities gds"
+  }
+]

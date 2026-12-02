@@ -10,6 +10,7 @@ const LINKS = [
   { href: "/build", fa: "ساخت", en: "Build" },
   { href: "/registry", fa: "ثبت‌ها", en: "Registry" },
   { href: "/benchmark", fa: "سنجش", en: "Benchmark" },
+  { href: "/validation", fa: "بلوغ", en: "TRL 5" },
   { href: "/license", fa: "مجوز", en: "License" },
   { href: "/privacy", fa: "حریم", en: "Privacy" },
   { href: "/developers", fa: "API", en: "API" },

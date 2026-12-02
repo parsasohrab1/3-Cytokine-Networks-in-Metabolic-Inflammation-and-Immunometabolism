@@ -93,9 +93,10 @@ export default function HomePage() {
       </section>
       <p className="note">
         {t(
-          "بدون Docker، پایگاه SQLite و گراف داخل حافظه کار می‌کند. Neo4j، Weaviate، Redis و Celery با docker compose وصل می‌شوند. عدد صفحه سنجش دقت آینده‌نگر نیست.",
-          "Without Docker the app uses SQLite and an in-memory graph. Neo4j, Weaviate, Redis, and Celery attach through docker compose. The benchmark figure is not prospective accuracy."
-        )}
+          "بدون Docker، پایگاه SQLite و گراف داخل حافظه کار می‌کند. Neo4j، Weaviate، Redis و Celery با docker compose وصل می‌شوند. عدد صفحه سنجش دقت آینده‌نگر نیست. رکورد بلوغ ۵ در صفحه بلوغ است.",
+          "Without Docker the app uses SQLite and an in-memory graph. Neo4j, Weaviate, Redis, and Celery attach through docker compose. The benchmark figure is not prospective accuracy. The TRL 5 record is on the readiness page."
+        )}{" "}
+        <Link href="/validation">{t("رکورد بلوغ", "Readiness record")}</Link>
       </p>
     </div>
   );

@@ -1,0 +1,14 @@
+[
+  {
+    "accession": "E-MTAB-3616",
+    "repository": "BioStudies",
+    "title": "AMB-study (Interactions between adipose tissue, muscle, and bone during growth - Role of adiposity-related low-grade inflammation",
+    "source": "BioStudies API v1"
+  },
+  {
+    "accession": "E-GEOD-20966",
+    "repository": "BioStudies",
+    "title": "Expression data from pancreatic beta-cells obtained from type 2 diabetic subjects and non-diabetic controls",
+    "source": "BioStudies API v1"
+  }
+]

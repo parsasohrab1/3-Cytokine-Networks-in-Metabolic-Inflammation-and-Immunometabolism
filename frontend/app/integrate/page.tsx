@@ -22,6 +22,7 @@ type Dataset = {
   counts_as_evidence: boolean;
   metabolites: string[];
   focus_symbols: string[];
+  public_record?: { title?: string; source?: string } | null;
 };
 
 type Edge = {
@@ -114,6 +115,12 @@ export default function IntegratePage() {
             <p>{lang === "fa" ? row.title_fa : row.title_en}</p>
             <p>{lang === "fa" ? row.contrast_fa : row.contrast_en}</p>
             <p className="note">{row.citation}</p>
+            {row.public_record?.title ? (
+              <p className="note">
+                {t("عنوان دانلودشده", "Downloaded title")}: {row.public_record.title}
+                {row.public_record.source ? ` · ${row.public_record.source}` : ""}
+              </p>
+            ) : null}
             <p>{lang === "fa" ? row.caveat_fa : row.caveat_en}</p>
             <p>
               {row.counts_as_evidence

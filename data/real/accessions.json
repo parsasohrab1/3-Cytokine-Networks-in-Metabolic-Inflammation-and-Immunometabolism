@@ -1,0 +1,72 @@
+[
+  {
+    "accession": "GSE59034",
+    "repository": "GEO",
+    "title": "A Memory for Obesity in Adipose Tissue",
+    "organism": "Homo sapiens",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "GSE25401",
+    "repository": "GEO",
+    "title": "Adipose Tissue MicroRNAs as Regulators of CCL2 Production in Human Obesity [gene expression]",
+    "organism": "Homo sapiens",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "GSE48452",
+    "repository": "GEO",
+    "title": "Human liver biopsy of different phases from control to NASH",
+    "organism": "Homo sapiens",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "GSE20966",
+    "repository": "GEO",
+    "title": "Gene expression profiles of beta-cell enriched tissue obtained by Laser Capture Microdissection from subjects with type 2 diabetes",
+    "organism": "Homo sapiens",
+    "source": "NCBI E-utilities gds"
+  },
+  {
+    "accession": "E-MTAB-3616",
+    "repository": "BioStudies",
+    "title": "AMB-study (Interactions between adipose tissue, muscle, and bone during growth - Role of adiposity-related low-grade inflammation",
+    "organism": "",
+    "source": "BioStudies API v1"
+  },
+  {
+    "accession": "E-GEOD-20966",
+    "repository": "BioStudies",
+    "title": "Expression data from pancreatic beta-cells obtained from type 2 diabetic subjects and non-diabetic controls",
+    "organism": "",
+    "source": "BioStudies API v1"
+  },
+  {
+    "accession": "MTBLS1051",
+    "repository": "MetaboLights",
+    "title": "Integration of whole-body [18F]FDG PET/MRI with non-targeted metabolomics can provide new insights on tissue-specific insulin resistance in type 2 diabetes",
+    "organism": "",
+    "source": "MetaboLights WS"
+  },
+  {
+    "accession": "MTBLS653",
+    "repository": "MetaboLights",
+    "title": "A data integration multi-omics approach to study calorie restriction-induced changes in insulin sensitivity",
+    "organism": "",
+    "source": "MetaboLights WS"
+  },
+  {
+    "accession": "PXD024734",
+    "repository": "PRIDE",
+    "title": "Comparative proteomics of human visceral and subcutaneous adipocytes",
+    "organism": "Homo sapiens (human)",
+    "source": "PRIDE archive v2"
+  },
+  {
+    "accession": "PXD051911",
+    "repository": "PRIDE",
+    "title": "Deep proteome profiling of metabolic dysfunction-associated steatotic liver disease",
+    "organism": "Homo sapiens (human)",
+    "source": "PRIDE archive v2"
+  }
+]

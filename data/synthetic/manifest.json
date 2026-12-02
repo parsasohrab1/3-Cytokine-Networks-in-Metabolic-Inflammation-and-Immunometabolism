@@ -1,0 +1,11 @@
+{
+  "seed": 20261202,
+  "hypotheses": 120,
+  "studies": 18,
+  "rubric_bands": {
+    "divergent": 69,
+    "partial": 19,
+    "aligned": 32
+  },
+  "note": "rubric_band is the independent labeling function, not the API scorer and not an experimental outcome. studies.json is synthetic and is not a repository download."
+}

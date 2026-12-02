@@ -1,0 +1,14 @@
+[
+  {
+    "accession": "MTBLS1051",
+    "repository": "MetaboLights",
+    "title": "Integration of whole-body [18F]FDG PET/MRI with non-targeted metabolomics can provide new insights on tissue-specific insulin resistance in type 2 diabetes",
+    "source": "MetaboLights WS"
+  },
+  {
+    "accession": "MTBLS653",
+    "repository": "MetaboLights",
+    "title": "A data integration multi-omics approach to study calorie restriction-induced changes in insulin sensitivity",
+    "source": "MetaboLights WS"
+  }
+]

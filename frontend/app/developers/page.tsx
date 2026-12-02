@@ -15,6 +15,7 @@ const ROWS = [
   ["POST /hypotheses/{id}/reproduce", "تکرار نتیجه قفل‌شده", "Repeat the locked result"],
   ["GET /hypotheses/{id}/export", "استناد", "Citation"],
   ["GET /benchmark", "بازیابی موارد ثابت", "Recovery of the fixed cases"],
+  ["GET /validation", "رکورد بلوغ ۵", "TRL 5 record"],
   ["GET /publisher", "نمای تجمعی ناشر", "Publisher aggregate"],
 ];
 

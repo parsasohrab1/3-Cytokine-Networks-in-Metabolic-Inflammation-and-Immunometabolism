@@ -1,0 +1,436 @@
+{
+  "product": "ImmunoMetaboNet",
+  "claim": "TRL 5 software subsystem: the concordance policy, public omics adapters, and hypothesis registration run together on downloaded study records and a held-fixed hypothesis set.",
+  "claim_fa": "\u0628\u0644\u0648\u063a \u06f5 \u0628\u0631\u0627\u06cc \u0632\u06cc\u0631\u0633\u06cc\u0633\u062a\u0645 \u0646\u0631\u0645\u200c\u0627\u0641\u0632\u0627\u0631: \u0633\u06cc\u0627\u0633\u062a \u0647\u0645\u200c\u062e\u0648\u0627\u0646\u06cc\u060c \u0622\u062f\u0627\u067e\u062a\u0648\u0631 \u062f\u0627\u062f\u0647 \u0639\u0645\u0648\u0645\u06cc\u060c \u0648 \u062b\u0628\u062a \u0641\u0631\u0636\u06cc\u0647 \u0631\u0648\u06cc \u0631\u06a9\u0648\u0631\u062f\u0647\u0627\u06cc \u062f\u0627\u0646\u0644\u0648\u062f\u0634\u062f\u0647 \u0648 \u0645\u062c\u0645\u0648\u0639\u0647 \u062b\u0627\u0628\u062a \u0641\u0631\u0636\u06cc\u0647 \u0628\u0627 \u0647\u0645 \u0627\u062c\u0631\u0627 \u0645\u06cc\u200c\u0634\u0648\u0646\u062f.",
+  "not_claimed": "Not a differential-expression analysis, not a medical device, and not prospective accuracy. Synthetic rubric agreement is a consistency check only.",
+  "not_claimed_fa": "\u062a\u062d\u0644\u06cc\u0644 \u0627\u0641\u062a\u0631\u0627\u0642\u06cc \u0646\u06cc\u0633\u062a\u060c \u062f\u0633\u062a\u06af\u0627\u0647 \u067e\u0632\u0634\u06a9\u06cc \u0646\u06cc\u0633\u062a\u060c \u0648 \u062f\u0642\u062a \u0622\u06cc\u0646\u062f\u0647\u200c\u0646\u06af\u0631 \u0646\u06cc\u0633\u062a. \u062a\u0648\u0627\u0641\u0642 \u0628\u0631\u0686\u0633\u0628 \u0645\u0635\u0646\u0648\u0639\u06cc \u0641\u0642\u0637 \u0628\u0631\u0631\u0633\u06cc \u0633\u0627\u0632\u06af\u0627\u0631\u06cc \u0627\u0633\u062a.",
+  "gates": {
+    "landmark_band_accuracy_min": 0.8,
+    "novel_band_accuracy_min": 0.75,
+    "landmark_n_min": 8,
+    "novel_n_min": 12,
+    "accession_min": 8,
+    "resolved_pmid_min": 6,
+    "real_source_min": 4,
+    "synthetic_hypothesis_min": 100
+  },
+  "checks": {
+    "landmark_accuracy": true,
+    "novel_accuracy": true,
+    "leave_one_out": true,
+    "accessions": true,
+    "resolved_pmids": true,
+    "real_sources": true,
+    "synthetic_hypotheses": true,
+    "synthetic_schema": true,
+    "synthetic_score_not_constant": true,
+    "mirror_not_double_counted": true,
+    "plasma_not_tissue_evidence": true,
+    "registration_roundtrip": true
+  },
+  "passed": true,
+  "splits": {
+    "landmark": {
+      "n": 9,
+      "accuracy": 1.0,
+      "misses": []
+    },
+    "novel": {
+      "n": 13,
+      "accuracy": 1.0,
+      "misses": []
+    }
+  },
+  "leave_one_out": [
+    {
+      "id": "adipose-palmitate-tnf-ceramide",
+      "hidden": [
+        "P01"
+      ],
+      "full_band": "aligned",
+      "full_score": 89.3,
+      "loo_band": "partial",
+      "loo_score": 60.7,
+      "dropped": true,
+      "band_changed": true
+    },
+    {
+      "id": "itaconate-brake",
+      "hidden": [
+        "P06"
+      ],
+      "full_band": "aligned",
+      "full_score": 88.0,
+      "loo_band": "divergent",
+      "loo_score": 0.0,
+      "dropped": true,
+      "band_changed": true
+    },
+    {
+      "id": "islet-glucose-iapp",
+      "hidden": [
+        "P07"
+      ],
+      "full_band": "aligned",
+      "full_score": 85.5,
+      "loo_band": "partial",
+      "loo_score": 43.0,
+      "dropped": true,
+      "band_changed": true
+    },
+    {
+      "id": "palmitate-to-il6-indirect",
+      "hidden": [
+        "P03"
+      ],
+      "full_band": "partial",
+      "full_score": 40.7,
+      "loo_band": "divergent",
+      "loo_score": 0.0,
+      "dropped": true,
+      "band_changed": true
+    },
+    {
+      "id": "adiponectin-restrains-tnf",
+      "hidden": [
+        "P09"
+      ],
+      "full_band": "aligned",
+      "full_score": 82.0,
+      "loo_band": "divergent",
+      "loo_score": 0.0,
+      "dropped": true,
+      "band_changed": true
+    },
+    {
+      "id": "palmitate-plus-itaconate",
+      "hidden": [
+        "P06"
+      ],
+      "full_band": "aligned",
+      "full_score": 95.0,
+      "loo_band": "partial",
+      "loo_score": 51.0,
+      "dropped": true,
+      "band_changed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "adipose-palmitate-tnf-ceramide",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 89.3,
+      "statuses": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "Three adipose human edges match P01, P02, and P03. Transcriptome plus the palmitate metabolome coverage adds the full bonus."
+    },
+    {
+      "id": "liver-succinate-ceramide",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 77.3,
+      "statuses": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P05, P04, and P02 are signed for liver. No liver metabolome accession names these analytes, so there is no omics bonus."
+    },
+    {
+      "id": "itaconate-brake",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 88.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P06 is an inhibitory edge. Hiding P06 removes the only support, which is the sensitivity check."
+    },
+    {
+      "id": "islet-glucose-iapp",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 85.5,
+      "statuses": [
+        "supported",
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P07 and P08 are human islet edges. Glucose is not a named analyte of the adipose metabolome record."
+    },
+    {
+      "id": "il10-opposes-tnf",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 72.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P10 opposes TNF in adipose. Weight 0.72 is above the aligned threshold without a second layer."
+    },
+    {
+      "id": "itaconate-reversed",
+      "split": "landmark",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 0.0,
+      "statuses": [
+        "contradicted"
+      ],
+      "pass": true,
+      "rationale": "The opposite sign of P06 is a contradiction and takes the fixed penalty."
+    },
+    {
+      "id": "adiponectin-reversed",
+      "split": "landmark",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 0.0,
+      "statuses": [
+        "contradicted"
+      ],
+      "pass": true,
+      "rationale": "P09 restrains TNF. The inducing arrow is the contradicted direction."
+    },
+    {
+      "id": "leucine-to-tnf",
+      "split": "landmark",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 0.0,
+      "statuses": [
+        "unsupported"
+      ],
+      "pass": true,
+      "rationale": "Leucine is context in C02, not a signed cytokine edge, so credit stays zero."
+    },
+    {
+      "id": "palmitate-to-il6-indirect",
+      "split": "landmark",
+      "expected_band": "partial",
+      "band": "partial",
+      "concordance": 40.7,
+      "statuses": [
+        "indirect"
+      ],
+      "pass": true,
+      "rationale": "No direct edge. The one-intermediate path P01 then P03 keeps a partial credit and does not take the omics bonus."
+    },
+    {
+      "id": "mouse-glucose-islet",
+      "split": "novel",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 34.0,
+      "statuses": [
+        "species_mismatch"
+      ],
+      "pass": true,
+      "rationale": "P07 is human islets only. A mouse arrow is a species mismatch and stays under 40."
+    },
+    {
+      "id": "liver-palmitate-tnf",
+      "split": "novel",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 30.1,
+      "statuses": [
+        "tissue_mismatch"
+      ],
+      "pass": true,
+      "rationale": "P01 is adipose only. The same arrow in liver is a tissue mismatch."
+    },
+    {
+      "id": "adiponectin-restrains-tnf",
+      "split": "novel",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 82.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P09 matches in adipose. Proteome coverage lists ADIPOQ but not TNF, so the bonus needs a second layer and is not awarded."
+    },
+    {
+      "id": "mouse-il10-tnf",
+      "split": "novel",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 72.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P10 includes mouse. Public arrays in the snapshot are human, so no coverage bonus is available."
+    },
+    {
+      "id": "pancreas-succinate",
+      "split": "novel",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 28.7,
+      "statuses": [
+        "tissue_mismatch"
+      ],
+      "pass": true,
+      "rationale": "P05 is adipose and liver, transferred from macrophages. Pancreas is outside that tissue list."
+    },
+    {
+      "id": "succinate-then-il6",
+      "split": "novel",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 74.0,
+      "statuses": [
+        "supported",
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P05 and P04 match in adipose. Succinate is not a named analyte of MTBLS1051, so the mean of 0.82 and 0.66 stays without the metabolome bonus."
+    },
+    {
+      "id": "il1b-il6-alone",
+      "split": "novel",
+      "expected_band": "partial",
+      "band": "partial",
+      "concordance": 66.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P04 weight 0.66 is below 70 and only the transcriptome layer attaches, so the band is partial."
+    },
+    {
+      "id": "reverse-palmitate-arrow",
+      "split": "novel",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 14.0,
+      "statuses": [
+        "direction_mismatch"
+      ],
+      "pass": true,
+      "rationale": "TNF to palmitate reverses P01 in the same tissue and takes the direction penalty."
+    },
+    {
+      "id": "mixed-adiponectin-contradiction",
+      "split": "novel",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 12.0,
+      "statuses": [
+        "contradicted",
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "One contradicted adiponectin arrow plus one supported IL-10 arrow. The contradiction penalty keeps the score divergent."
+    },
+    {
+      "id": "leucine-to-il6",
+      "split": "novel",
+      "expected_band": "divergent",
+      "band": "divergent",
+      "concordance": 0.0,
+      "statuses": [
+        "unsupported"
+      ],
+      "pass": true,
+      "rationale": "Leucine still has no signed cytokine edge. Attaching it to IL-6 does not create support."
+    },
+    {
+      "id": "mouse-iapp",
+      "split": "novel",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 86.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P08 includes mouse. Weight 0.86 is aligned even though the snapshot arrays are human."
+    },
+    {
+      "id": "liver-itaconate",
+      "split": "novel",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 88.0,
+      "statuses": [
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P06 includes liver. Itaconate is not a named analyte of MTBLS1051, and that study is adipose, so no metabolome bonus."
+    },
+    {
+      "id": "palmitate-plus-itaconate",
+      "split": "novel",
+      "expected_band": "aligned",
+      "band": "aligned",
+      "concordance": 95.0,
+      "statuses": [
+        "supported",
+        "supported"
+      ],
+      "pass": true,
+      "rationale": "P01 and P06 match. Palmitate coverage plus cytokine transcripts award the full omics bonus. Hiding P06 must change the score."
+    }
+  ],
+  "synthetic_engine_bands": {
+    "divergent": 69,
+    "partial": 19,
+    "aligned": 32
+  },
+  "real_counts": {
+    "geo": 4,
+    "biostudies": 2,
+    "metabolights": 2,
+    "pride": 2,
+    "europepmc": 8,
+    "accessions": 10
+  },
+  "resolved_pmids": 8,
+  "real_files": [
+    "geo.json",
+    "biostudies.json",
+    "metabolights.json",
+    "pride.json",
+    "europepmc.json"
+  ],
+  "accessions": [
+    "E-GEOD-20966",
+    "E-MTAB-3616",
+    "GSE20966",
+    "GSE25401",
+    "GSE48452",
+    "GSE59034",
+    "MTBLS1051",
+    "MTBLS653",
+    "PXD024734",
+    "PXD051911"
+  ],
+  "schema_failures": [],
+  "registration": {
+    "ok": true,
+    "id": "IMN-2026-0001",
+    "content_hash": "adf29d26b7b78315342cf9373ec0ab629e686c6a513bef3dea1f7deea63a07f1"
+  },
+  "rubric_agreement": {
+    "n": 120,
+    "agreement": 1.0,
+    "role": "consistency check only; not a gate and not an experimental outcome"
+  }
+}

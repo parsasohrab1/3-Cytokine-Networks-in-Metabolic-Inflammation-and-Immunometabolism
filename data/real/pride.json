@@ -1,0 +1,16 @@
+[
+  {
+    "accession": "PXD024734",
+    "repository": "PRIDE",
+    "title": "Comparative proteomics of human visceral and subcutaneous adipocytes",
+    "organism": "Homo sapiens (human)",
+    "source": "PRIDE archive v2"
+  },
+  {
+    "accession": "PXD051911",
+    "repository": "PRIDE",
+    "title": "Deep proteome profiling of metabolic dysfunction-associated steatotic liver disease",
+    "organism": "Homo sapiens (human)",
+    "source": "PRIDE archive v2"
+  }
+]

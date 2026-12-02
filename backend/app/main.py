@@ -23,6 +23,7 @@ from app.network.catalog import (
     SNAPSHOT_ID,
     public_datasets,
 )
+from app.network.records import public_record_index, validation_report
 from app.network.validator import HypothesisError
 from app.schemas import EraseIn, HypothesisBody, HypothesisCreate
 from app.services.infra import Cache, GraphStore, VectorStore
@@ -178,11 +179,14 @@ def create_app() -> FastAPI:
     @app.get("/datasets")
     def datasets(tissue: str | None = None, layer: str | None = None):
         rows = public_datasets()
+        downloaded = public_record_index()
+        for row in rows:
+            row["public_record"] = downloaded.get(row["accession"])
         if tissue:
             rows = [row for row in rows if tissue in row["tissues"]]
         if layer:
             rows = [row for row in rows if row["layer"] == layer]
-        return {"datasets": rows, "prior_snapshot": SNAPSHOT_ID}
+        return {"datasets": rows, "prior_snapshot": SNAPSHOT_ID, "downloaded_accessions": len(downloaded)}
 
     @app.get("/prior")
     def prior():
@@ -256,6 +260,10 @@ def create_app() -> FastAPI:
     @app.get("/benchmark")
     def benchmark():
         return run_benchmark()
+
+    @app.get("/validation")
+    def validation():
+        return validation_report()
 
     @app.get("/kpi")
     def kpi(session: Session = Depends(get_session)):

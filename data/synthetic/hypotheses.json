@@ -1,0 +1,4680 @@
+[
+  {
+    "hypothesis_id": "SYN-0004",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0044",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0078",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed TNF inhibits IL6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed TNF inhibits IL6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "TNF",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "TNF",
+          "target": "IL6",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0110",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0071",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed IAPP inhibits IL1B",
+      "tissue": "pancreas",
+      "species": "human",
+      "contrast": "synthetic contrast pancreas human",
+      "hypothesis": "Synthetic reversed IAPP inhibits IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IAPP",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IAPP",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0032",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0068",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0051",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0109",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0098",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 88.0,
+    "hypothesis": {
+      "title": "Synthetic exact ITACONATE inhibits IL1B in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact ITACONATE inhibits IL1B in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ITACONATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ITACONATE",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0033",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0075",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0046",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0058",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0019",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0027",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0062",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0024",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0007",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 82.0,
+    "hypothesis": {
+      "title": "Synthetic exact SUCCINATE induces IL1B in liver",
+      "tissue": "liver",
+      "species": "mouse",
+      "contrast": "synthetic contrast liver mouse",
+      "hypothesis": "Synthetic exact SUCCINATE induces IL1B in liver",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "SUCCINATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "SUCCINATE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0054",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0006",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0083",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0037",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0014",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 72.0,
+    "hypothesis": {
+      "title": "Synthetic exact IL10 inhibits TNF in adipose",
+      "tissue": "adipose",
+      "species": "mouse",
+      "contrast": "synthetic contrast adipose mouse",
+      "hypothesis": "Synthetic exact IL10 inhibits TNF in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL10",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0034",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0092",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed PALMITATE inhibits CERAMIDE",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic reversed PALMITATE inhibits CERAMIDE",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "CERAMIDE",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "CERAMIDE",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0003",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0091",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 84.0,
+    "hypothesis": {
+      "title": "Synthetic exact PALMITATE induces CERAMIDE in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact PALMITATE induces CERAMIDE in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "CERAMIDE",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "CERAMIDE",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0047",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0120",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed PALMITATE inhibits TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed PALMITATE inhibits TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0095",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0016",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0067",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0059",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0085",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed GLUCOSE inhibits IL1B",
+      "tissue": "pancreas",
+      "species": "human",
+      "contrast": "synthetic contrast pancreas human",
+      "hypothesis": "Synthetic reversed GLUCOSE inhibits IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0066",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0021",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 82.0,
+    "hypothesis": {
+      "title": "Synthetic exact SUCCINATE induces IL1B in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact SUCCINATE induces IL1B in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "SUCCINATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "SUCCINATE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0042",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 86.0,
+    "hypothesis": {
+      "title": "Synthetic exact IAPP induces IL1B in pancreas",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic exact IAPP induces IL1B in pancreas",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IAPP",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IAPP",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0105",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 86.0,
+    "hypothesis": {
+      "title": "Synthetic exact PALMITATE induces TNF in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact PALMITATE induces TNF in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0041",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0008",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed ITACONATE induces IL1B",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed ITACONATE induces IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ITACONATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ITACONATE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0035",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 66.0,
+    "hypothesis": {
+      "title": "Synthetic exact IL1B induces IL6 in liver",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic exact IL1B induces IL6 in liver",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL1B",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL1B",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0060",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0012",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0101",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0116",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0115",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0081",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0001",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed PALMITATE inhibits CERAMIDE",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed PALMITATE inhibits CERAMIDE",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "CERAMIDE",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "CERAMIDE",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0090",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0056",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 86.0,
+    "hypothesis": {
+      "title": "Synthetic exact IAPP induces IL1B in pancreas",
+      "tissue": "pancreas",
+      "species": "human",
+      "contrast": "synthetic contrast pancreas human",
+      "hypothesis": "Synthetic exact IAPP induces IL1B in pancreas",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IAPP",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IAPP",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0100",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0097",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0114",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0082",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0063",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 74.0,
+    "hypothesis": {
+      "title": "Synthetic exact TNF induces IL6 in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact TNF induces IL6 in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "TNF",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "TNF",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0030",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0052",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0108",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0025",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0076",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0028",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 78.0,
+    "hypothesis": {
+      "title": "Synthetic exact ADIPOQ inhibits TNF in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact ADIPOQ inhibits TNF in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ADIPOQ",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ADIPOQ",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0119",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 72.0,
+    "hypothesis": {
+      "title": "Synthetic exact IL10 inhibits TNF in adipose",
+      "tissue": "adipose",
+      "species": "mouse",
+      "contrast": "synthetic contrast adipose mouse",
+      "hypothesis": "Synthetic exact IL10 inhibits TNF in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL10",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0080",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0013",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0011",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0089",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0096",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0103",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0074",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0099",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed ITACONATE induces IL1B",
+      "tissue": "liver",
+      "species": "mouse",
+      "contrast": "synthetic contrast liver mouse",
+      "hypothesis": "Synthetic reversed ITACONATE induces IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ITACONATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ITACONATE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0077",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 84.0,
+    "hypothesis": {
+      "title": "Synthetic exact PALMITATE induces CERAMIDE in liver",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic exact PALMITATE induces CERAMIDE in liver",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "CERAMIDE",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "CERAMIDE",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0036",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed SUCCINATE inhibits IL1B",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed SUCCINATE inhibits IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "SUCCINATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "SUCCINATE",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0026",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0045",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0023",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0107",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0049",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 66.0,
+    "hypothesis": {
+      "title": "Synthetic exact IL1B induces IL6 in adipose",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic exact IL1B induces IL6 in adipose",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL1B",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL1B",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0018",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0073",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0111",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0050",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed IL1B inhibits IL6",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic reversed IL1B inhibits IL6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL1B",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL1B",
+          "target": "IL6",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0015",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed PALMITATE inhibits TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed PALMITATE inhibits TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0055",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0038",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0069",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0093",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0057",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed IAPP inhibits IL1B",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic reversed IAPP inhibits IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IAPP",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IAPP",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0029",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed IL10 induces TNF",
+      "tissue": "adipose",
+      "species": "mouse",
+      "contrast": "synthetic contrast adipose mouse",
+      "hypothesis": "Synthetic reversed IL10 induces TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL10",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0053",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0064",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed IL1B inhibits IL6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed IL1B inhibits IL6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "IL1B",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "IL1B",
+          "target": "IL6",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0048",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0087",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0086",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0118",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0104",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0088",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0009",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0106",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed PALMITATE inhibits CERAMIDE",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed PALMITATE inhibits CERAMIDE",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "CERAMIDE",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "CERAMIDE",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0010",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0102",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0020",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 87.0,
+    "hypothesis": {
+      "title": "Synthetic palmitate and IL-10 together",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic palmitate and IL-10 together",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        },
+        {
+          "symbol": "IL10",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        },
+        {
+          "source": "IL10",
+          "target": "TNF",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0084",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 88.0,
+    "hypothesis": {
+      "title": "Synthetic exact ITACONATE inhibits IL1B in liver",
+      "tissue": "liver",
+      "species": "mouse",
+      "contrast": "synthetic contrast liver mouse",
+      "hypothesis": "Synthetic exact ITACONATE inhibits IL1B in liver",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ITACONATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ITACONATE",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0043",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed ADIPOQ induces TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed ADIPOQ induces TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ADIPOQ",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ADIPOQ",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0005",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0072",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0061",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0039",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 34.0,
+    "hypothesis": {
+      "title": "Synthetic mouse transfer of the human glucose edge",
+      "tissue": "pancreas",
+      "species": "mouse",
+      "contrast": "synthetic contrast pancreas mouse",
+      "hypothesis": "Synthetic mouse transfer of the human glucose edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0117",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0112",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 82.0,
+    "hypothesis": {
+      "title": "Synthetic exact SUCCINATE induces IL1B in liver",
+      "tissue": "liver",
+      "species": "mouse",
+      "contrast": "synthetic contrast liver mouse",
+      "hypothesis": "Synthetic exact SUCCINATE induces IL1B in liver",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "SUCCINATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "SUCCINATE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0070",
+    "seed": 20261202,
+    "rubric_band": "aligned",
+    "rubric_concordance": 85.0,
+    "hypothesis": {
+      "title": "Synthetic exact GLUCOSE induces IL1B in pancreas",
+      "tissue": "pancreas",
+      "species": "human",
+      "contrast": "synthetic contrast pancreas human",
+      "hypothesis": "Synthetic exact GLUCOSE induces IL1B in pancreas",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "GLUCOSE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "GLUCOSE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0031",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0065",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0017",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0113",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed ITACONATE induces IL1B",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic reversed ITACONATE induces IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "ITACONATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "ITACONATE",
+          "target": "IL1B",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0094",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic leucine to TNF",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic leucine to TNF",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "LEUCINE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "LEUCINE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0002",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0040",
+    "seed": 20261202,
+    "rubric_band": "partial",
+    "rubric_concordance": 40.7,
+    "hypothesis": {
+      "title": "Synthetic indirect palmitate to IL-6",
+      "tissue": "adipose",
+      "species": "human",
+      "contrast": "synthetic contrast adipose human",
+      "hypothesis": "Synthetic indirect palmitate to IL-6",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL6",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "IL6",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0079",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 30.1,
+    "hypothesis": {
+      "title": "Synthetic liver transfer of the adipose palmitate edge",
+      "tissue": "liver",
+      "species": "human",
+      "contrast": "synthetic contrast liver human",
+      "hypothesis": "Synthetic liver transfer of the adipose palmitate edge",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome"
+      ],
+      "nodes": [
+        {
+          "symbol": "PALMITATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "TNF",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "PALMITATE",
+          "target": "TNF",
+          "relation": "induces"
+        }
+      ]
+    }
+  },
+  {
+    "hypothesis_id": "SYN-0022",
+    "seed": 20261202,
+    "rubric_band": "divergent",
+    "rubric_concordance": 0.0,
+    "hypothesis": {
+      "title": "Synthetic reversed SUCCINATE inhibits IL1B",
+      "tissue": "liver",
+      "species": "mouse",
+      "contrast": "synthetic contrast liver mouse",
+      "hypothesis": "Synthetic reversed SUCCINATE inhibits IL1B",
+      "analysis_plan": "Synthetic corpus. The rubric label is not an experimental result.",
+      "primary_endpoint": "Direction of each edge against the published prior.",
+      "declared_layers": [
+        "transcriptome",
+        "metabolome"
+      ],
+      "nodes": [
+        {
+          "symbol": "SUCCINATE",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "symbol": "IL1B",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "edges": [
+        {
+          "source": "SUCCINATE",
+          "target": "IL1B",
+          "relation": "inhibits"
+        }
+      ]
+    }
+  }
+]

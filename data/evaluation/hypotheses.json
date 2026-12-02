@@ -1,0 +1,573 @@
+{
+  "policy": "Expected bands were fixed from the published credit rules. The scorer does not read expected_band. Leave-one-out hides named prior edges and a change is a successful sensitivity result.",
+  "cases": [
+    {
+      "id": "adipose-palmitate-tnf-ceramide",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "rationale": "Three adipose human edges match P01, P02, and P03. Transcriptome plus the palmitate metabolome coverage adds the full bonus.",
+      "hide_edge_ids": ["P01"],
+      "expect_leave_one_out_change": true,
+      "hypothesis": {
+        "title": "adipose-palmitate-tnf-ceramide",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "adipose-palmitate-tnf-ceramide",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "PALMITATE", "x": 40, "y": 80},
+          {"symbol": "TNF", "x": 180, "y": 80},
+          {"symbol": "CERAMIDE", "x": 320, "y": 80},
+          {"symbol": "IL6", "x": 460, "y": 80}
+        ],
+        "edges": [
+          {"source": "PALMITATE", "target": "TNF", "relation": "induces"},
+          {"source": "PALMITATE", "target": "CERAMIDE", "relation": "induces"},
+          {"source": "TNF", "target": "IL6", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "liver-succinate-ceramide",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "rationale": "P05, P04, and P02 are signed for liver. No liver metabolome accession names these analytes, so there is no omics bonus.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "liver-succinate-ceramide",
+        "tissue": "liver",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "liver-succinate-ceramide",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "SUCCINATE", "x": 40, "y": 80},
+          {"symbol": "IL1B", "x": 180, "y": 80},
+          {"symbol": "IL6", "x": 320, "y": 80},
+          {"symbol": "PALMITATE", "x": 460, "y": 80},
+          {"symbol": "CERAMIDE", "x": 600, "y": 80}
+        ],
+        "edges": [
+          {"source": "SUCCINATE", "target": "IL1B", "relation": "induces"},
+          {"source": "IL1B", "target": "IL6", "relation": "induces"},
+          {"source": "PALMITATE", "target": "CERAMIDE", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "itaconate-brake",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "rationale": "P06 is an inhibitory edge. Hiding P06 removes the only support, which is the sensitivity check.",
+      "hide_edge_ids": ["P06"],
+      "expect_leave_one_out_change": true,
+      "hypothesis": {
+        "title": "itaconate-brake",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "itaconate-brake",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "ITACONATE", "x": 40, "y": 80},
+          {"symbol": "IL1B", "x": 180, "y": 80}
+        ],
+        "edges": [
+          {"source": "ITACONATE", "target": "IL1B", "relation": "inhibits"}
+        ]
+      }
+    },
+    {
+      "id": "islet-glucose-iapp",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "rationale": "P07 and P08 are human islet edges. Glucose is not a named analyte of the adipose metabolome record.",
+      "hide_edge_ids": ["P07"],
+      "expect_leave_one_out_change": true,
+      "hypothesis": {
+        "title": "islet-glucose-iapp",
+        "tissue": "pancreas",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "islet-glucose-iapp",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "GLUCOSE", "x": 40, "y": 80},
+          {"symbol": "IL1B", "x": 180, "y": 80},
+          {"symbol": "IAPP", "x": 320, "y": 80}
+        ],
+        "edges": [
+          {"source": "GLUCOSE", "target": "IL1B", "relation": "induces"},
+          {"source": "IAPP", "target": "IL1B", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "il10-opposes-tnf",
+      "split": "landmark",
+      "expected_band": "aligned",
+      "rationale": "P10 opposes TNF in adipose. Weight 0.72 is above the aligned threshold without a second layer.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "il10-opposes-tnf",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "il10-opposes-tnf",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "IL10", "x": 40, "y": 80},
+          {"symbol": "TNF", "x": 180, "y": 80}
+        ],
+        "edges": [
+          {"source": "IL10", "target": "TNF", "relation": "inhibits"}
+        ]
+      }
+    },
+    {
+      "id": "itaconate-reversed",
+      "split": "landmark",
+      "expected_band": "divergent",
+      "rationale": "The opposite sign of P06 is a contradiction and takes the fixed penalty.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "itaconate-reversed",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "itaconate-reversed",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "ITACONATE", "x": 40, "y": 80},
+          {"symbol": "IL1B", "x": 180, "y": 80}
+        ],
+        "edges": [
+          {"source": "ITACONATE", "target": "IL1B", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "adiponectin-reversed",
+      "split": "landmark",
+      "expected_band": "divergent",
+      "rationale": "P09 restrains TNF. The inducing arrow is the contradicted direction.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "adiponectin-reversed",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "adiponectin-reversed",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "ADIPOQ", "x": 40, "y": 80},
+          {"symbol": "TNF", "x": 180, "y": 80}
+        ],
+        "edges": [
+          {"source": "ADIPOQ", "target": "TNF", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "leucine-to-tnf",
+      "split": "landmark",
+      "expected_band": "divergent",
+      "rationale": "Leucine is context in C02, not a signed cytokine edge, so credit stays zero.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "leucine-to-tnf",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "leucine-to-tnf",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "LEUCINE", "x": 40, "y": 80},
+          {"symbol": "TNF", "x": 180, "y": 80}
+        ],
+        "edges": [
+          {"source": "LEUCINE", "target": "TNF", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "palmitate-to-il6-indirect",
+      "split": "landmark",
+      "expected_band": "partial",
+      "rationale": "No direct edge. The one-intermediate path P01 then P03 keeps a partial credit and does not take the omics bonus.",
+      "hide_edge_ids": ["P03"],
+      "expect_leave_one_out_change": true,
+      "hypothesis": {
+        "title": "palmitate-to-il6-indirect",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "benchmark contrast",
+        "hypothesis": "palmitate-to-il6-indirect",
+        "analysis_plan": "",
+        "primary_endpoint": "edge-level agreement with the prior",
+        "declared_layers": ["transcriptome", "proteome", "metabolome"],
+        "nodes": [
+          {"symbol": "PALMITATE", "x": 40, "y": 80},
+          {"symbol": "IL6", "x": 180, "y": 80}
+        ],
+        "edges": [
+          {"source": "PALMITATE", "target": "IL6", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "mouse-glucose-islet",
+      "split": "novel",
+      "expected_band": "divergent",
+      "rationale": "P07 is human islets only. A mouse arrow is a species mismatch and stays under 40.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Mouse islet glucose to IL-1β",
+        "tissue": "pancreas",
+        "species": "mouse",
+        "contrast": "high glucose versus basal, mouse islets",
+        "hypothesis": "The human glucose to IL-1β edge is being asked in the mouse.",
+        "analysis_plan": "Do not transfer the human-only edge.",
+        "primary_endpoint": "Species of the glucose edge.",
+        "declared_layers": ["transcriptome"],
+        "nodes": [
+          {"symbol": "GLUCOSE", "x": 10, "y": 10},
+          {"symbol": "IL1B", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "GLUCOSE", "target": "IL1B", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "liver-palmitate-tnf",
+      "split": "novel",
+      "expected_band": "divergent",
+      "rationale": "P01 is adipose only. The same arrow in liver is a tissue mismatch.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Liver palmitate to TNF",
+        "tissue": "liver",
+        "species": "human",
+        "contrast": "NAFLD biopsy versus control",
+        "hypothesis": "Palmitate raises TNF in liver by the adipose edge.",
+        "analysis_plan": "Keep the tissue restriction.",
+        "primary_endpoint": "Tissue of the palmitate to TNF edge.",
+        "declared_layers": ["transcriptome", "metabolome"],
+        "nodes": [
+          {"symbol": "PALMITATE", "x": 10, "y": 10},
+          {"symbol": "TNF", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "PALMITATE", "target": "TNF", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "adiponectin-restrains-tnf",
+      "split": "novel",
+      "expected_band": "aligned",
+      "rationale": "P09 matches in adipose. Proteome coverage lists ADIPOQ but not TNF, so the bonus needs a second layer and is not awarded.",
+      "hide_edge_ids": ["P09"],
+      "expect_leave_one_out_change": true,
+      "hypothesis": {
+        "title": "Adiponectin restrains TNF",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "subcutaneous adipocytes, obese",
+        "hypothesis": "Adiponectin restrains TNF in adipose macrophages.",
+        "analysis_plan": "Report the prior edge beside the lock.",
+        "primary_endpoint": "Direction of the adiponectin edge.",
+        "declared_layers": ["transcriptome", "proteome"],
+        "nodes": [
+          {"symbol": "ADIPOQ", "x": 10, "y": 10},
+          {"symbol": "TNF", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "ADIPOQ", "target": "TNF", "relation": "inhibits"}
+        ]
+      }
+    },
+    {
+      "id": "mouse-il10-tnf",
+      "split": "novel",
+      "expected_band": "aligned",
+      "rationale": "P10 includes mouse. Public arrays in the snapshot are human, so no coverage bonus is available.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Mouse adipose IL-10 opposes TNF",
+        "tissue": "adipose",
+        "species": "mouse",
+        "contrast": "diet-induced obesity versus chow",
+        "hypothesis": "The IL-10 program opposes TNF in mouse adipose macrophages.",
+        "analysis_plan": "Species is in the prior.",
+        "primary_endpoint": "Direction of the IL-10 edge.",
+        "declared_layers": ["transcriptome"],
+        "nodes": [
+          {"symbol": "IL10", "x": 10, "y": 10},
+          {"symbol": "TNF", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "IL10", "target": "TNF", "relation": "inhibits"}
+        ]
+      }
+    },
+    {
+      "id": "pancreas-succinate",
+      "split": "novel",
+      "expected_band": "divergent",
+      "rationale": "P05 is adipose and liver, transferred from macrophages. Pancreas is outside that tissue list.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Islet succinate to IL-1β",
+        "tissue": "pancreas",
+        "species": "human",
+        "contrast": "islet culture",
+        "hypothesis": "Succinate raises IL-1β inside the islet.",
+        "analysis_plan": "Do not extend the macrophage transfer to islets.",
+        "primary_endpoint": "Tissue of the succinate edge.",
+        "declared_layers": ["metabolome", "transcriptome"],
+        "nodes": [
+          {"symbol": "SUCCINATE", "x": 10, "y": 10},
+          {"symbol": "IL1B", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "SUCCINATE", "target": "IL1B", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "succinate-then-il6",
+      "split": "novel",
+      "expected_band": "aligned",
+      "rationale": "P05 and P04 match in adipose. Succinate is not a named analyte of MTBLS1051, so the mean of 0.82 and 0.66 stays without the metabolome bonus.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Succinate to IL-1β to IL-6",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "obese subcutaneous adipose",
+        "hypothesis": "Succinate raises IL-1β and IL-1β sits upstream of IL-6.",
+        "analysis_plan": "Keep the macrophage-transfer caveat on the succinate edge.",
+        "primary_endpoint": "Both arrows against the prior.",
+        "declared_layers": ["transcriptome", "metabolome"],
+        "nodes": [
+          {"symbol": "SUCCINATE", "x": 10, "y": 10},
+          {"symbol": "IL1B", "x": 80, "y": 10},
+          {"symbol": "IL6", "x": 150, "y": 10}
+        ],
+        "edges": [
+          {"source": "SUCCINATE", "target": "IL1B", "relation": "induces"},
+          {"source": "IL1B", "target": "IL6", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "il1b-il6-alone",
+      "split": "novel",
+      "expected_band": "partial",
+      "rationale": "P04 weight 0.66 is below 70 and only the transcriptome layer attaches, so the band is partial.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "IL-1β upstream of IL-6",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "obese versus lean adipose",
+        "hypothesis": "IL-1β is upstream of IL-6 in adipose.",
+        "analysis_plan": "This edge is review-level.",
+        "primary_endpoint": "Single cytokine edge.",
+        "declared_layers": ["transcriptome"],
+        "nodes": [
+          {"symbol": "IL1B", "x": 10, "y": 10},
+          {"symbol": "IL6", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "IL1B", "target": "IL6", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "reverse-palmitate-arrow",
+      "split": "novel",
+      "expected_band": "divergent",
+      "rationale": "TNF to palmitate reverses P01 in the same tissue and takes the direction penalty.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "TNF raises palmitate",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "obese adipose",
+        "hypothesis": "TNF is drawn as the cause of palmitate.",
+        "analysis_plan": "The prior arrow points the other way.",
+        "primary_endpoint": "Arrow direction.",
+        "declared_layers": ["transcriptome", "metabolome"],
+        "nodes": [
+          {"symbol": "TNF", "x": 10, "y": 10},
+          {"symbol": "PALMITATE", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "TNF", "target": "PALMITATE", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "mixed-adiponectin-contradiction",
+      "split": "novel",
+      "expected_band": "divergent",
+      "rationale": "One contradicted adiponectin arrow plus one supported IL-10 arrow. The contradiction penalty keeps the score divergent.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Adiponectin induces TNF while IL-10 restrains it",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "obese adipose",
+        "hypothesis": "Adiponectin is drawn as inducing TNF beside an opposing IL-10 edge.",
+        "analysis_plan": "The contradiction is not cancelled by the second edge.",
+        "primary_endpoint": "Presence of a contradicted edge.",
+        "declared_layers": ["transcriptome"],
+        "nodes": [
+          {"symbol": "ADIPOQ", "x": 10, "y": 10},
+          {"symbol": "TNF", "x": 80, "y": 10},
+          {"symbol": "IL10", "x": 10, "y": 80}
+        ],
+        "edges": [
+          {"source": "ADIPOQ", "target": "TNF", "relation": "induces"},
+          {"source": "IL10", "target": "TNF", "relation": "inhibits"}
+        ]
+      }
+    },
+    {
+      "id": "leucine-to-il6",
+      "split": "novel",
+      "expected_band": "divergent",
+      "rationale": "Leucine still has no signed cytokine edge. Attaching it to IL-6 does not create support.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Leucine raises IL-6",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "obese versus lean",
+        "hypothesis": "Leucine induces IL-6 in adipose.",
+        "analysis_plan": "Context text must not raise credit.",
+        "primary_endpoint": "Unsupported metabolite edge.",
+        "declared_layers": ["metabolome", "transcriptome"],
+        "nodes": [
+          {"symbol": "LEUCINE", "x": 10, "y": 10},
+          {"symbol": "IL6", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "LEUCINE", "target": "IL6", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "mouse-iapp",
+      "split": "novel",
+      "expected_band": "aligned",
+      "rationale": "P08 includes mouse. Weight 0.86 is aligned even though the snapshot arrays are human.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Mouse IAPP to IL-1β",
+        "tissue": "pancreas",
+        "species": "mouse",
+        "contrast": "islet amyloid",
+        "hypothesis": "IAPP oligomers raise IL-1β in mouse islets.",
+        "analysis_plan": "Priming caveat stays in the prior text.",
+        "primary_endpoint": "IAPP edge direction.",
+        "declared_layers": ["transcriptome"],
+        "nodes": [
+          {"symbol": "IAPP", "x": 10, "y": 10},
+          {"symbol": "IL1B", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "IAPP", "target": "IL1B", "relation": "induces"}
+        ]
+      }
+    },
+    {
+      "id": "liver-itaconate",
+      "split": "novel",
+      "expected_band": "aligned",
+      "rationale": "P06 includes liver. Itaconate is not a named analyte of MTBLS1051, and that study is adipose, so no metabolome bonus.",
+      "hide_edge_ids": [],
+      "expect_leave_one_out_change": false,
+      "hypothesis": {
+        "title": "Liver itaconate brake",
+        "tissue": "liver",
+        "species": "human",
+        "contrast": "myeloid cells in liver",
+        "hypothesis": "Itaconate lowers IL-1β in liver myeloid cells.",
+        "analysis_plan": "State the macrophage transfer.",
+        "primary_endpoint": "Inhibitory direction.",
+        "declared_layers": ["transcriptome", "metabolome"],
+        "nodes": [
+          {"symbol": "ITACONATE", "x": 10, "y": 10},
+          {"symbol": "IL1B", "x": 80, "y": 10}
+        ],
+        "edges": [
+          {"source": "ITACONATE", "target": "IL1B", "relation": "inhibits"}
+        ]
+      }
+    },
+    {
+      "id": "palmitate-plus-itaconate",
+      "split": "novel",
+      "expected_band": "aligned",
+      "rationale": "P01 and P06 match. Palmitate coverage plus cytokine transcripts award the full omics bonus. Hiding P06 must change the score.",
+      "hide_edge_ids": ["P06"],
+      "expect_leave_one_out_change": true,
+      "hypothesis": {
+        "title": "Palmitate raises TNF and itaconate restrains IL-1β",
+        "tissue": "adipose",
+        "species": "human",
+        "contrast": "obese subcutaneous adipose",
+        "hypothesis": "Palmitate raises TNF while itaconate restrains IL-1β.",
+        "analysis_plan": "Publish both prior edges.",
+        "primary_endpoint": "Two supported directions.",
+        "declared_layers": ["transcriptome", "metabolome"],
+        "nodes": [
+          {"symbol": "PALMITATE", "x": 10, "y": 10},
+          {"symbol": "TNF", "x": 80, "y": 10},
+          {"symbol": "ITACONATE", "x": 10, "y": 80},
+          {"symbol": "IL1B", "x": 80, "y": 80}
+        ],
+        "edges": [
+          {"source": "PALMITATE", "target": "TNF", "relation": "induces"},
+          {"source": "ITACONATE", "target": "IL1B", "relation": "inhibits"}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "fetched_at": "2026-12-02T10:46:57.271201+00:00",
+  "counts": {
+    "geo": 4,
+    "biostudies": 2,
+    "metabolights": 2,
+    "pride": 2,
+    "europepmc": 8,
+    "accessions": 10
+  },
+  "files": {
+    "geo.json": {
+      "sha256": "890f82c2f8649e61a4bbac9aaaa5ceed1860996bb8f38463a9b1a45cb0920f4b",
+      "bytes": 1250
+    },
+    "biostudies.json": {
+      "sha256": "8660cd13e1a06867282b2608bd81d1e9836005bf92d622b12044cfd4935a80fa",
+      "bytes": 500
+    },
+    "metabolights.json": {
+      "sha256": "1676ecd49f8ad5d99499109bdfe3f652733b036acb99b81279aa02e52a7c34fa",
+      "bytes": 520
+    },
+    "pride.json": {
+      "sha256": "b75bbf8741124725abab6930928d5de94869aac172cb46718c9002a0722a9de9",
+      "bytes": 480
+    },
+    "europepmc.json": {
+      "sha256": "aa0f8cbe3c4be3687792506ca7d39305153600717aed12c55f9935737a53009d",
+      "bytes": 1828
+    },
+    "accessions.json": {
+      "sha256": "3e29887dc7e318244dea2064fba440d5cc8dc0a2922b82f2804a4a6ba0b0eeb6",
+      "bytes": 2521
+    }
+  },
+  "note": "Study-level metadata only. These files do not change edge credit and are not differential calls."
+}

@@ -214,19 +214,19 @@ def _coverage_clause(hits: list[dict], lang: str) -> str:
     return "Data coverage, not a differential call: " + "; ".join(parts) + "."
 
 
-def _indirect(source: str, target: str, sign: int, tissue: str, species: str) -> dict | None:
-    if source not in PRIOR_GRAPH or target not in PRIOR_GRAPH:
+def _indirect(source: str, target: str, sign: int, tissue: str, species: str, graph: nx.DiGraph) -> dict | None:
+    if source not in graph or target not in graph:
         return None
     best = None
     try:
-        paths = nx.all_simple_paths(PRIOR_GRAPH, source, target, cutoff=2)
+        paths = nx.all_simple_paths(graph, source, target, cutoff=2)
     except nx.NetworkXError:
         return None
     for path in paths:
         if len(path) != 3:
             continue
-        first = PRIOR_GRAPH.edges[path[0], path[1]]
-        second = PRIOR_GRAPH.edges[path[1], path[2]]
+        first = graph.edges[path[0], path[1]]
+        second = graph.edges[path[1], path[2]]
         if tissue not in first["tissues"] or tissue not in second["tissues"]:
             continue
         if species not in first["species"] or species not in second["species"]:
@@ -239,8 +239,28 @@ def _indirect(source: str, target: str, sign: int, tissue: str, species: str) ->
     return best
 
 
-def _judge(edge: dict, tissue: str, species: str) -> tuple[str, float, dict | None, dict | None]:
-    direct = PRIOR_BY_PAIR.get((edge["source"], edge["target"]))
+def _prior_view(hide_edge_ids: list[str] | None) -> tuple[dict, nx.DiGraph]:
+    hidden = set(hide_edge_ids or [])
+    if not hidden:
+        return PRIOR_BY_PAIR, PRIOR_GRAPH
+    edges = [edge for edge in PRIOR if edge["id"] not in hidden]
+    by_pair = {(edge["source"], edge["target"]): edge for edge in edges}
+    graph = nx.DiGraph()
+    for edge in edges:
+        graph.add_edge(edge["source"], edge["target"], **edge)
+    return by_pair, graph
+
+
+def _judge(
+    edge: dict,
+    tissue: str,
+    species: str,
+    by_pair: dict | None = None,
+    graph: nx.DiGraph | None = None,
+) -> tuple[str, float, dict | None, dict | None]:
+    by_pair = PRIOR_BY_PAIR if by_pair is None else by_pair
+    graph = PRIOR_GRAPH if graph is None else graph
+    direct = by_pair.get((edge["source"], edge["target"]))
     if direct is not None:
         sign_ok = direct["sign"] == edge["sign"]
         tissue_ok = tissue in direct["tissues"]
@@ -252,10 +272,10 @@ def _judge(edge: dict, tissue: str, species: str) -> tuple[str, float, dict | No
         if not species_ok:
             return "species_mismatch", round(direct["weight"] * PARAMS["species_factor"], 4), direct, None
         return "supported", direct["weight"], direct, None
-    reverse = PRIOR_BY_PAIR.get((edge["target"], edge["source"]))
+    reverse = by_pair.get((edge["target"], edge["source"]))
     if reverse is not None and tissue in reverse["tissues"]:
         return "direction_mismatch", PARAMS["direction_credit"], reverse, None
-    via = _indirect(edge["source"], edge["target"], edge["sign"], tissue, species)
+    via = _indirect(edge["source"], edge["target"], edge["sign"], tissue, species, graph)
     if via is not None:
         return "indirect", via["credit"], None, via
     return "unsupported", 0.0, None, None
@@ -305,17 +325,18 @@ def _band(score: float) -> str:
     return "divergent"
 
 
-def validate(body: dict) -> dict:
+def validate(body: dict, hide_edge_ids: list[str] | None = None) -> dict:
     payload = normalize(body)
     tissue = payload["tissue"]
     species = payload["species"]
     declared = payload["declared_layers"] or list(LAYERS)
     used_symbols = {edge["source"] for edge in payload["edges"]} | {edge["target"] for edge in payload["edges"]}
     notes = context_for(used_symbols, tissue)
+    by_pair, graph = _prior_view(hide_edge_ids)
 
     judged = []
     for edge in payload["edges"]:
-        status, credit, direct, via = _judge(edge, tissue, species)
+        status, credit, direct, via = _judge(edge, tissue, species, by_pair, graph)
         hits = []
         if status in {"supported", "indirect"}:
             hits = _dataset_hits(edge["source"], edge["target"], tissue, species, declared)
@@ -406,6 +427,8 @@ def validate(body: dict) -> dict:
     result["narrative_en"] = " ".join(item["sentence_en"] for item in judged) + " " + result["formula_en"]
     result["narrative_fa"] = " ".join(item["sentence_fa"] for item in judged) + " " + result["formula_fa"]
     result["narrative_source"] = "template"
+    if hide_edge_ids:
+        result["hidden_edges"] = sorted(set(hide_edge_ids))
     return result
 
 
